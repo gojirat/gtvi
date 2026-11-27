@@ -1,0 +1,120 @@
+{
+  "@@locale": "en",
+  "appName": "VI6: GTA 6 Cheats Map & Guide",
+  "tabHome": "Home",
+  "tabMap": "Map",
+  "tabCheats": "Cheats",
+  "tabSaved": "Saved",
+  "tabProfile": "Profile",
+  "leonidaGuide": "LEONIDA GUIDE",
+  "searchPlaceholder": "Search vehicles, guns, cheats, spawns, regions…",
+  "exploreLeonida": "Explore Leonida",
+  "exploreLeonidaSub": "Tap any region to jump straight onto the interactive map",
+  "openMap": "Open Map",
+  "catalogue": "Catalogue",
+  "catalogueSub": "14 categories • Complete Leonida companion",
+  "collected": "Collected",
+  "saved": "Saved",
+  "myPins": "My Pins",
+  "chapter": "Chapter",
+  "cheatCodes": "CHEAT CODES",
+  "searchCheatsHint": "Search cheats (invincibility, wanted, car…)",
+  "trophyFootnote": "Cheats never save, and they switch trophies off for the session.",
+  "howCheatsWork": "HOW CHEATS WORK",
+  "copySequence": "Copy sequence",
+  "details": "Details",
+  "myStuff": "MY STUFF",
+  "collection": "Collection",
+  "profileAndSettings": "PROFILE & SETTINGS",
+  "gameSetup": "Game Setup",
+  "consoleController": "Console Controller",
+  "editionOwned": "Edition Owned",
+  "protagonistPref": "Protagonist Preference",
+  "storyProgress": "Story Progress",
+  "alwaysRevealSpoilers": "Always reveal spoilers",
+  "language": "Language",
+  "systemDefault": "System Default",
+  "communitySpawns": "Community & Map Spawns",
+  "submitSpawn": "Submit a Spawn Location",
+  "mySubmissions": "My Submissions",
+  "appAndData": "App & Data",
+  "replayTour": "Replay Welcome Tour",
+  "resetLocalData": "Reset Local Progress",
+  "skipIntro": "Skip intro",
+  "continueLabel": "CONTINUE",
+  "startExploring": "START EXPLORING",
+  "onboardingHeroTitle": "EVERYTHING IN LEONIDA",
+  "onboardingHeroBody": "Spawns, collectibles, cheats and every car and gun — in one app. Unlock bonus perks for free with rewarded videos.",
+  "onboardingMapTitle": "SPAWNS, FILTERS & YOUR OWN PINS",
+  "onboardingMapBody": "Zoom across Leonida from Mount Kalaga to the Leonida Keys. Drop custom pins and filter spawns effortlessly.",
+  "onboardingCollectTitle": "COLLECT & TRACK EVERYTHING",
+  "onboardingCollectBody": "Bookmark cheats, track vehicles and wildlife, generate foil share cards, and stay spoiler-safe.",
+  "pickYourConsole": "PICK YOUR CONSOLE",
+  "yourEdition": "YOUR EDITION",
+  "rewardedUnlocksTitle": "FREE FEATURE UNLOCKS",
+  "rewardedUnlocksSub": "No IAP required — watch 3 optional short videos to unlock any perk permanently",
+  "watchVideoProgress": "Watch video ({watched}/{required})",
+  "@watchVideoProgress": {
+    "placeholders": {
+      "watched": {
+        "type": "int"
+      },
+      "required": {
+        "type": "int"
+      }
+    }
+  },
+  "unlockedPermanently": "Unlocked Permanently",
+  "freeLimitReachedTitle": "Free Limit Reached",
+  "freeLimitReachedBody": "You reached the free limit ({limit}). Watch {remaining} optional short video(s) to unlock this feature permanently — no purchase needed.",
+  "@freeLimitReachedBody": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      },
+      "remaining": {
+        "type": "int"
+      }
+    }
+  },
+  "adPolicyNotice": "100% optional: each video saves your progress immediately (0/3 → 3/3) and never expires.",
+  "adRoutingLabel": "Ad Network Routing",
+  "perkUnlimitedSavesTitle": "Unlimited Bookmarks & Collection",
+  "perkUnlimitedSavesDesc": "Save unlimited vehicles, weapons, spawns & cheats (free limit: 5)",
+  "perkUnlimitedPinsTitle": "Unlimited Personal Map Pins",
+  "perkUnlimitedPinsDesc": "Drop unlimited custom color-coded pins across Leonida (free limit: 3)",
+  "perkShareCardsTitle": "Foil Share Card Finishes",
+  "perkShareCardsDesc": "Unlock Ocean Neon & Sunset Gold holographic share cards",
+  "perkMapFiltersTitle": "Pro Map Layers & Spawn Submissions",
+  "perkMapFiltersDesc": "Hide found spawns, use advanced map filters & add custom spawns",
+  "loadingAd": "Loading video ad…",
+  "adUnavailable": "No video ad available right now. Please check your connection and try again.",
+  "videoProgressSaved": "Progress saved! {watched}/{required} videos watched.",
+  "@videoProgressSaved": {
+    "placeholders": {
+      "watched": {
+        "type": "int"
+      },
+      "required": {
+        "type": "int"
+      }
+    }
+  },
+  "perkUnlockedToast": "Feature unlocked permanently!",
+  "mapFilters": "MAP FILTERS",
+  "showAll": "Show All",
+  "hideAll": "Hide All",
+  "longPressToPin": "Long-press to pin",
+  "shareCard": "SHARE CARD",
+  "copyAndShare": "COPY & SHARE CARD",
+  "spoilerShield": "SPOILER SHIELD",
+  "tapToReveal": "Tap to reveal what happens",
+  "gotIt": "GOT IT",
+  "cancel": "Cancel",
+  "save": "SAVE",
+  "rateTitle": "Enjoying VI6?",
+  "rateBody": "Your 5-star review helps fellow Leonida players discover free cheats & map updates!",
+  "rateNow": "Rate 5 Stars",
+  "rateLater": "Maybe Later",
+  "rateMenuLabel": "Rate VI6"
+}
